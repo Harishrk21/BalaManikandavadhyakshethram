@@ -2,7 +2,6 @@ import React from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "../styles/Home.css";
 import heroImage from "../assets/hero-image.jpg";
-import guruImage from "../assets/guru.jpg";
 import InstagramCarousel from "../components/InstagramCarousel";
 import SEO from "../components/SEO";
 import ServiceAreasHub from "../components/ServiceAreasHub";
@@ -12,6 +11,7 @@ import { PAGE_SEO, getLocalBusinessSchema } from "../data/seoData";
 import { SEO_IMAGES } from "../data/seoImages";
 
 const aboutImage = `${process.env.PUBLIC_URL}/about.jpg`;
+const guruImage = `${process.env.PUBLIC_URL}/vineesh.png`;
 
 const Home = () => {
   const navigate = useNavigate();
