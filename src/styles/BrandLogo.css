@@ -1,0 +1,73 @@
+.brand-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand-logo-wrap--with-text {
+  text-align: left;
+}
+
+.brand-logo {
+  display: block;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.brand-logo--sm {
+  width: 48px;
+  height: 48px;
+}
+
+.brand-logo--md {
+  width: 72px;
+  height: 72px;
+}
+
+.brand-logo--lg {
+  width: 112px;
+  height: 112px;
+}
+
+.brand-logo--xl {
+  width: clamp(100px, 22vw, 148px);
+  height: clamp(100px, 22vw, 148px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.brand-logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.brand-logo-name {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  font-weight: 700;
+  color: #facc15;
+  line-height: 1.25;
+}
+
+.brand-logo-tagline {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  line-height: 1.3;
+}
+
+.brand-logo-wrap--lg .brand-logo-name,
+.brand-logo-wrap--xl .brand-logo-name {
+  font-size: clamp(1.1rem, 3vw, 1.35rem);
+}
+
+.brand-logo-wrap:hover .brand-logo {
+  transform: scale(1.04);
+  filter: brightness(1.06);
+}

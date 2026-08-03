@@ -24,7 +24,7 @@ const InstrumentsPage = () => {
         ogImage={SEO_IMAGES.instruments}
       />
       <div className="instruments-header">
-        <h1>Traditional Kerala Percussion & Temple Instruments</h1>
+        <h1>Instruments for Chenda Melam in Chennai</h1>
         <p>
           Explore the instruments that power Kerala's temple festivals, classical arts, and devotional
           traditions — from the thunderous Chenda Melam of Thrissur Pooram to the sacred rhythms of

@@ -24,6 +24,25 @@
   margin-right: auto;
 }
 
+.courses-header-logo {
+  justify-content: center;
+  margin: 0 auto 18px;
+}
+
+.courses-eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #facc15;
+  margin-bottom: 12px;
+}
+
+.courses-specialties {
+  margin: 18px auto 0;
+}
+
 .courses-title {
   font-size: clamp(1.75rem, 5vw, 3rem);
   color: #facc15;

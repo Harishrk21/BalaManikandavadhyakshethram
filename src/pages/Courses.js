@@ -2,7 +2,9 @@ import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import "../styles/Courses.css";
 import SEO from "../components/SEO";
+import BrandSpecialties from "../components/BrandSpecialties";
 import { PAGE_SEO } from "../data/seoData";
+import { BRAND_TAGLINE } from "../data/brandMessaging";
 import { SEO_IMAGES } from "../data/seoImages";
 import EnrollmentForm from "./EnrollmentForm";
 import chendaImage from "../assets/chenda.jpg";
@@ -437,12 +439,14 @@ const Courses = () => {
       />
 
       <div className="courses-header">
-        <h1 className="courses-title">Chenda Melam Courses & Kerala Percussion</h1>
+        <span className="courses-eyebrow">{BRAND_TAGLINE}</span>
+        <h1 className="courses-title">Chenda Melam Courses in Chennai</h1>
         <p className="courses-subtitle">
-          Learn Chenda Melam — <Link to="/chenda-classes-chennai">online and offline classes in Chennai</Link>.
+          Learn Kerala style traditional Chenda Melam from specialist gurus — <Link to="/chenda-classes-chennai">online and offline classes in Chennai</Link>.
           Master Kerala percussion from beginner to advanced.{" "}
-          <Link to="/chenda-melam-chennai">Book wedding Chenda Melam</Link> performances.
+          <Link to="/chenda-melam-chennai">Book wedding Chenda Melam specialists</Link> for your event.
         </p>
+        <BrandSpecialties compact className="courses-specialties" />
         <Link to="/" className="back-button">Back to Home</Link>
       </div>
 

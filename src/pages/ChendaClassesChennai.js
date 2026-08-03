@@ -1,9 +1,12 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
+import BrandSpecialties from "../components/BrandSpecialties";
 import { CONTACT } from "../data/contactInfo";
+import { BRAND_TAGLINE } from "../data/brandMessaging";
 import { PAGE_SEO, GLOBAL_ONLINE_REGIONS, SITE_NAME, getLocalBusinessSchema } from "../data/seoData";
 import { SEO_IMAGES } from "../data/seoImages";
+import { publicImage, CLASSES_IMAGES } from "../data/pageImages";
 import melams from "../data/melamsData";
 import "../styles/ClassesPage.css";
 
@@ -72,16 +75,20 @@ const ChendaClassesChennai = () => (
     />
 
     <main className="classes-page">
-      <header className="classes-hero">
-        <div className="classes-hero__glow" aria-hidden="true" />
+      <header
+        className="classes-hero"
+        style={{ backgroundImage: `url(${publicImage(CLASSES_IMAGES.hero)})` }}
+      >
+        <div className="classes-hero__overlay" aria-hidden="true" />
         <div className="classes-hero__inner">
-          <span className="classes-eyebrow">Global Online · Chennai Offline</span>
-          <h1>Chenda Melam Classes — Learn Anywhere</h1>
+          <span className="classes-eyebrow">{BRAND_TAGLINE}</span>
+          <h1>Chenda Melam Classes in Chennai</h1>
           <p className="classes-hero__lead">
-            Structured Kerala percussion training from beginner stick work to advanced{" "}
+            Learn <strong>Kerala style traditional Chenda Melam</strong> from specialist gurus — beginner stick work to advanced{" "}
             <strong>Panchari Melam</strong> and <strong>Pandi Melam</strong> — under Guru{" "}
             <strong>Thiruvambady Vineesh Maarar</strong> at {SITE_NAME}.
           </p>
+          <BrandSpecialties compact className="classes-hero-specialties" />
           <div className="classes-hero__cta">
             <Link to="/courses" className="classes-btn classes-btn--primary">View All Courses</Link>
             <a
@@ -230,7 +237,7 @@ const ChendaClassesChennai = () => (
           </div>
           <nav className="classes-links" aria-label="Related pages">
             <Link to="/courses">All Courses</Link>
-            <Link to="/chenda-melam-chennai">Wedding Melam Booking</Link>
+            <Link to="/chenda-melam-chennai">Kerala Chenda Melam for Wedding</Link>
             <Link to="/testimonials">Reviews</Link>
             <Link to="/contact">Contact</Link>
           </nav>

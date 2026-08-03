@@ -14,6 +14,7 @@ import Programs from "./pages/Programs";
 import Awards from "./pages/Awards";
 import Testimonials from "./pages/Testimonials";
 import Melams from "./pages/Melams";
+import Fusions from "./pages/Fusions";
 import ChendaMelamChennai from "./pages/ChendaMelamChennai";
 import ChendaMelamArea from "./pages/ChendaMelamArea";
 import ChendaClassesChennai from "./pages/ChendaClassesChennai";
@@ -31,11 +32,12 @@ const AppRoutes = () => {
       <Route path="/instruments" element={<InstrumentsPage />} />
       <Route path="/programs" element={<Programs />} />
       <Route path="/melams" element={<Melams />} />
+      <Route path="/fusions" element={<Fusions />} />
       <Route path="/chenda-melam-chennai" element={<ChendaMelamChennai />} />
       <Route path="/chenda-classes-chennai" element={<ChendaClassesChennai />} />
-      <Route path="/:pageSlug" element={<ChendaMelamArea />} />
       <Route path="/awards" element={<Awards />} />
       <Route path="/testimonials" element={<Testimonials />} />
+      <Route path="/:pageSlug" element={<ChendaMelamArea />} />
     </Routes>
   );
 };
@@ -45,9 +47,12 @@ const App = () => {
     <Router>
       <Analytics />
       <ScrollToTop />
+      <a href="#main-content" className="skip-to-content">
+        Skip to main content
+      </a>
       <div className="app-shell">
         <Navbar />
-        <div id="main-content" className="app-main" role="main" tabIndex={-1}>
+        <div id="main-content" className="app-main" tabIndex={-1}>
           <AppRoutes />
         </div>
         <Footer />

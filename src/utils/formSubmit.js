@@ -23,7 +23,7 @@ const buildPayload = ({ mode, course, formData }) => {
   const payload = {
     _subject: subject,
     _template: "table",
-    _captcha: "false",
+    _captcha: "true",
     _cc: CONTACT.formCcEmail,
     "Form Type": isCourse ? "Course Enrollment" : "Event / Wedding Booking",
     Name: formData.name,

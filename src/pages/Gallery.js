@@ -49,7 +49,7 @@ const Gallery = () => {
         path={PAGE_SEO.gallery.path}
         ogImage={SEO_IMAGES.gallery}
       />
-      <h1 className="gallery-title">Chenda Melam Gallery</h1>
+      <h1 className="gallery-title">Chenda Melam Gallery in Chennai</h1>
       <p className="gallery-description">
         {galleryItems.length} moments from {SITE_NAME} — temple programs,
         corporate events, training sessions, and festival performances across Tamil Nadu and Kerala.

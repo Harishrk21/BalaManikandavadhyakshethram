@@ -5,6 +5,31 @@
   padding: 40px 16px 24px; /* Reduce padding on mobile */
 }
 
+.footer-brand-bar {
+  max-width: 1200px;
+  margin: 0 auto 36px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(250, 204, 21, 0.15);
+  display: flex;
+  justify-content: center;
+}
+
+.footer-brand {
+  justify-content: center;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .footer-brand-bar {
+    justify-content: flex-start;
+  }
+
+  .footer-brand {
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
 /* Main footer content container */
 .footer-container {
   display: grid;

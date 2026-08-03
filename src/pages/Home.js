@@ -1,17 +1,17 @@
 import React from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "../styles/Home.css";
-import "../styles/SeoPages.css";
 import heroImage from "../assets/hero-image.jpg";
-import guruImage from "../assets/guru.png";
+import guruImage from "../assets/guru.jpg";
 import InstagramCarousel from "../components/InstagramCarousel";
 import SEO from "../components/SEO";
-import { CONTACT, BRAND_NAME } from "../data/contactInfo";
-import { PAGE_SEO, TAMIL_NADU_CITIES, ANDHRA_PRADESH_CITIES, TELANGANA_CITIES, getLocalBusinessSchema } from "../data/seoData";
-import { CHENNAI_AREA_PAGES, getAreaPath } from "../data/chennaiAreaPages";
+import ServiceAreasHub from "../components/ServiceAreasHub";
+import { BRAND_NAME } from "../data/contactInfo";
+import { BRAND_TAGLINE, BRAND_HERO_SUBTITLE } from "../data/brandMessaging";
+import { PAGE_SEO, getLocalBusinessSchema } from "../data/seoData";
 import { SEO_IMAGES } from "../data/seoImages";
 
-const aboutImage = `${process.env.PUBLIC_URL}/about.png`;
+const aboutImage = `${process.env.PUBLIC_URL}/about.jpg`;
 
 const Home = () => {
   const navigate = useNavigate();
@@ -27,16 +27,13 @@ const Home = () => {
 
       {/* Hero Section */}
       <div className="hero-section">
-        <img src={heroImage} alt="Chenda Melam Chennai - Kerala Wedding Melam Performance" className="hero-image" />
+        <img src={heroImage} alt="Kerala Chenda Melam for wedding — Chennai performance" className="hero-image" />
         <div className="hero-content">
           <h1 className="hero-title">{BRAND_NAME}</h1>
-          <h2 className="hero-tagline">Chenda Melam in Chennai</h2>
-          <p className="hero-subtitle">
-            Book professional Chenda Melam for wedding in Chennai, Tamil Nadu, Andhra Pradesh & Telangana.
-            Online Chenda Melam classes globally. Traditional Kerala Melam for groom entry, baraat & reception.
-          </p>
+          <h2 className="hero-tagline">{BRAND_TAGLINE}</h2>
+          <p className="hero-subtitle">{BRAND_HERO_SUBTITLE}</p>
           <div className="hero-button-row">
-            <button className="hero-button" onClick={() => navigate("/chenda-melam-chennai")}>Book Wedding Melam</button>
+            <button className="hero-button" onClick={() => navigate("/chenda-melam-chennai")}>Book for Wedding</button>
             <button className="hero-button hero-button-outline" onClick={() => navigate("/chenda-classes-chennai")}>Chenda Classes</button>
           </div>
         </div>
@@ -53,15 +50,14 @@ const Home = () => {
         <div className="section-content">
           <h2 className="section-title">About {BRAND_NAME}</h2>
           <p className="section-text">
-            <strong>{BRAND_NAME}</strong> is a professional <strong>Chenda Melam team</strong> and percussion academy
-            serving <strong>Chennai</strong> and all of Tamil Nadu. We specialise in <strong>wedding Chenda Melam Chennai</strong> —
-            groom entry, bride entry, baraat, reception, and muhurtham — alongside authentic <strong>Kerala Chenda Melam</strong>,
-            <Link to="/melams"> Panchari Melam</Link>, and <Link to="/programs">Panchavadyam</Link> for temple and cultural events.
+            <strong>{BRAND_NAME}</strong> brings authentic Kerala Chenda Melam to weddings and cultural events across Chennai and South India.
+            From groom entry and baraat to reception and temple festivals, our specialists perform{" "}
+            <Link to="/melams">Panchari Melam</Link> and <Link to="/programs">Panchavadyam</Link> with the energy and tradition your occasion deserves.
           </p>
           <p className="section-text">
-            Under Guru <strong>Thiruvambady Vineesh Maarar</strong>, we offer <Link to="/chenda-classes-chennai">Chenda Melam classes in Chennai</Link> —
-            online and offline — covering classical melam forms and ensemble performance.
-            <Link to="/chenda-melam-chennai"> Book Chenda Melam</Link> for your wedding or <Link to="/contact">contact us on WhatsApp</Link> for instant booking.
+            Under Guru <strong>Thiruvambady Vineesh Maarar</strong>, we also offer <Link to="/chenda-classes-chennai">Chenda Melam classes</Link> —
+            online and at our Madipakkam academy. <Link to="/chenda-melam-chennai">Book a performance</Link> or{" "}
+            <Link to="/contact">message us on WhatsApp</Link> to get started.
           </p>
         </div>
       </div>
@@ -81,9 +77,9 @@ const Home = () => {
                   <line x1="14" y1="1" x2="14" y2="4"></line>
                 </svg>
               </div>
-              <h3 className="benefit-title">Authentic Learning</h3>
+              <h3 className="benefit-title">Kerala Style Traditional</h3>
               <p className="benefit-text">
-                Learn traditional techniques — Veekku, Chaapu, Melam patterns, and Panchavadyam structures — passed down through generations of Marar and temple artist lineages.
+                Learn authentic Kerala style techniques — Veekku, Chaapu, Melam patterns, and Panchavadyam — from specialist gurus in the Marar and temple artist lineage.
               </p>
             </div>
             
@@ -109,9 +105,9 @@ const Home = () => {
                   <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
                 </svg>
               </div>
-              <h3 className="benefit-title">Expert Guidance</h3>
+              <h3 className="benefit-title">Chenda Melam Specialists</h3>
               <p className="benefit-text">
-                Train under Thiruvambady Vineesh Maarar — an Idakka specialist with 30+ years of experience in Melam, Panchavadyam, Sopana Sangeetham, and temple festival performances.
+                Train under Thiruvambady Vineesh Maarar — Kerala percussion specialist with 30+ years in Melam, Panchavadyam, Sopana Sangeetham, and temple festival performances.
               </p>
             </div>
             
@@ -131,67 +127,49 @@ const Home = () => {
         </div>
       </div>
 
-      {/* SEO: Wedding Melam & Classes Chennai */}
-      <section className="home-seo-section">
-        <div className="home-seo-inner">
-          <h2>Chenda Melam Wedding & Classes — Chennai to Global</h2>
-          <p className="home-seo-sub">
-            Wedding Chenda Melam across Chennai, Tamil Nadu, Andhra Pradesh & Telangana.
-            Online Chenda Melam classes worldwide for students in USA, UK, UAE, and beyond.
+      {/* What we offer */}
+      <section className="home-services" aria-labelledby="home-services-heading">
+        <div className="home-services-inner">
+          <h2 id="home-services-heading" className="home-services-title">What We Offer</h2>
+          <p className="home-services-intro">
+            Whether you are planning a wedding or want to learn Kerala percussion, we are here to help.
           </p>
-          <div className="home-seo-grid">
-            <div className="home-seo-block">
-              <h3>Wedding Chenda Melam Chennai</h3>
-              <p>Book traditional Kerala wedding band for groom entry, baraat, reception, and muhurtham across all Chennai areas.</p>
-              <Link to="/chenda-melam-chennai">Book Chenda Melam Chennai →</Link>
-            </div>
-            <div className="home-seo-block">
-              <h3>Online Chenda Melam Class — Global</h3>
-              <p>Learn Chenda Melam online from anywhere — USA, UK, UAE, Singapore, Malaysia, Europe. Live classes with expert gurus.</p>
-              <Link to="/chenda-classes-chennai#global-online">Online Classes Worldwide →</Link>
-            </div>
-            <div className="home-seo-block">
-              <h3>Wedding Chenda Melam Tamil Nadu</h3>
-              <p>Chenda Melam for wedding in Tamil Nadu — Coimbatore, Madurai, Trichy, Salem and all major cities.</p>
-              <div className="home-seo-areas">
-                {TAMIL_NADU_CITIES.slice(0, 6).map((c) => <span key={c}>{c}</span>)}
-              </div>
-              <Link to="/chenda-melam-chennai#tamil-nadu">Tamil Nadu weddings →</Link>
-            </div>
-            <div className="home-seo-block">
-              <h3>Wedding Chenda Melam Andhra Pradesh</h3>
-              <p>Kerala Chenda Melam for weddings in Vijayawada, Visakhapatnam, Tirupati, Guntur and across AP.</p>
-              <div className="home-seo-areas">
-                {ANDHRA_PRADESH_CITIES.slice(0, 5).map((c) => <span key={c}>{c}</span>)}
-              </div>
-              <Link to="/chenda-melam-chennai#andhra-pradesh">Andhra Pradesh →</Link>
-            </div>
-            <div className="home-seo-block">
-              <h3>Wedding Chenda Melam Telangana</h3>
-              <p>Professional Chenda Melam team for Hyderabad weddings, Warangal, and Telangana marriage functions.</p>
-              <div className="home-seo-areas">
-                {TELANGANA_CITIES.slice(0, 5).map((c) => <span key={c}>{c}</span>)}
-              </div>
-              <Link to="/chenda-melam-chennai#telangana">Telangana weddings →</Link>
-            </div>
-            <div className="home-seo-block">
-              <h3>Chennai Areas We Cover</h3>
-              <p>Chenda Melam near me — all major Chennai neighbourhoods for weddings and events.</p>
-              <div className="home-seo-areas">
-                {CHENNAI_AREA_PAGES.map((a) => (
-                  <Link key={a.slug} to={getAreaPath(a.slug)}>{a.name}</Link>
-                ))}
-              </div>
-              <Link to="/chenda-melam-chennai#areas">All Chennai areas →</Link>
-            </div>
+          <div className="home-services-grid">
+            <article className="home-service-card">
+              <span className="home-service-icon" aria-hidden="true">💛</span>
+              <h3>Wedding Chenda Melam</h3>
+              <p>Groom entry, baraat, reception, and muhurtham — performed by experienced Kerala artists.</p>
+              <Link to="/chenda-melam-chennai" className="home-service-link">Book for your wedding</Link>
+            </article>
+            <article className="home-service-card">
+              <span className="home-service-icon" aria-hidden="true">🎓</span>
+              <h3>Chenda Melam Classes</h3>
+              <p>Learn online from anywhere or join offline batches at our Chennai academy.</p>
+              <Link to="/chenda-classes-chennai" className="home-service-link">View classes</Link>
+            </article>
+            <article className="home-service-card">
+              <span className="home-service-icon" aria-hidden="true">🏛️</span>
+              <h3>Temple &amp; Cultural Events</h3>
+              <p>Panchari Melam, Panchavadyam, and festival programs for temples and celebrations.</p>
+              <Link to="/programs" className="home-service-link">Explore programs</Link>
+            </article>
+            <article className="home-service-card">
+              <span className="home-service-icon" aria-hidden="true">🥁</span>
+              <h3>Chenda Melam Fusion</h3>
+              <p>Melam with Mridangam, Parai, Kanjira and folk drums — for weddings and stage collaborations.</p>
+              <Link to="/fusions" className="home-service-link">Explore fusions</Link>
+            </article>
           </div>
-          <div className="home-seo-ctas">
-            <a href={CONTACT.whatsapp} className="seo-cta primary" target="_blank" rel="noopener noreferrer">WhatsApp Booking</a>
-            <Link to="/contact" className="seo-cta outline">Chenda Melam Contact</Link>
-            <Link to="/programs" className="seo-cta outline">Wedding Programs</Link>
-          </div>
+          <p className="home-services-footnote">
+            Based in Chennai · Serving Tamil Nadu, Andhra Pradesh &amp; Telangana.{" "}
+            <Link to="/contact">Contact us</Link> for a quote.
+          </p>
         </div>
       </section>
+
+      <div className="home-areas-wrap">
+        <ServiceAreasHub compact />
+      </div>
 
       {/* About Guru Thiruvambady Vineesh Maarar */}
       <div className="section-container reverse guru-section">
@@ -200,7 +178,8 @@ const Home = () => {
             <img src={guruImage} alt="Guru Thiruvambady Vineesh Maarar" className="guru-image" />
           </div>
           <div className="guru-badges">
-            <span className="guru-badge">Idakka Specialist</span>
+            <span className="guru-badge">Kerala Style Traditional</span>
+            <span className="guru-badge">Chenda Melam Specialist</span>
             <span className="guru-badge">30+ Years</span>
             <span className="guru-badge">Gurukul Tradition</span>
           </div>

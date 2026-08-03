@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { SITE_URL, PRIMARY_KEYWORDS, SITE_NAME } from "../data/seoData";
+import { SITE_URL, SITE_NAME } from "../data/seoData";
 import { SEO_IMAGES } from "../data/seoImages";
 
 const setMeta = (name, content, attr = "name") => {
@@ -25,13 +25,11 @@ const setCanonical = (href) => {
 
 const SEO = ({ title, description, path = "/", keywords, jsonLd, ogImage }) => {
   const canonical = `${SITE_URL}${path === "/" ? "" : path}`;
-  const keywordStr = keywords || PRIMARY_KEYWORDS.join(", ");
   const image = ogImage || SEO_IMAGES.default;
 
   useEffect(() => {
     document.title = title;
     setMeta("description", description);
-    setMeta("keywords", keywordStr);
     setMeta("robots", "index, follow");
     setCanonical(canonical);
 
@@ -46,7 +44,7 @@ const SEO = ({ title, description, path = "/", keywords, jsonLd, ogImage }) => {
     setMeta("twitter:title", title);
     setMeta("twitter:description", description);
     setMeta("twitter:image", image);
-  }, [title, description, canonical, keywordStr, image]);
+  }, [title, description, canonical, image]);
 
   useEffect(() => {
     const id = "page-json-ld";
@@ -57,9 +55,7 @@ const SEO = ({ title, description, path = "/", keywords, jsonLd, ogImage }) => {
     const script = document.createElement("script");
     script.id = id;
     script.type = "application/ld+json";
-    script.textContent = JSON.stringify(
-      Array.isArray(jsonLd) ? jsonLd : jsonLd
-    );
+    script.textContent = JSON.stringify(jsonLd);
     document.head.appendChild(script);
     return () => {
       const el = document.getElementById(id);

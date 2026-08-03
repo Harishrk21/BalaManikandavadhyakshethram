@@ -5,8 +5,11 @@ export const SITE_NAME = BRAND_NAME;
 
 export const PRIMARY_KEYWORDS = [
   "Chenda Melam Chennai",
+  "Kerala Style Traditional Chenda Melam",
+  "Kerala Chenda Melam Specialists",
   "Kerala Chenda Melam",
   "Wedding Chenda Melam Chennai",
+  "Traditional Kerala Melam Specialists",
   "Chenda Melam for Wedding Tamil Nadu",
   "Chenda Melam for Wedding Andhra Pradesh",
   "Chenda Melam for Wedding Telangana",
@@ -52,7 +55,7 @@ export const WEDDING_OCCASIONS = [
   { title: "Groom Entry Chenda Melam", desc: "Powerful Kerala melam to welcome the groom — baraat-style procession." },
   { title: "Bride Entry Chenda Melam", desc: "Elegant traditional Chenda ensemble for the bride's ceremonial entry." },
   { title: "Baraat Chenda Melam", desc: "Energetic live percussion for wedding baraat and procession routes." },
-  { title: "Reception Chenda Melam", desc: "Premium Kerala wedding band for reception and evening celebrations." },
+  { title: "Reception Chenda Melam", desc: "Premium Kerala Chenda Melam for wedding receptions and evening celebrations." },
   { title: "Housewarming Chenda Melam", desc: "Auspicious Chenda Melam for griha pravesh and new home events." },
   { title: "Temple Festival Chenda Melam", desc: "Authentic Panchari Melam and temple melam for utsavams across Tamil Nadu." },
   { title: "Corporate & Inauguration", desc: "Professional Kerala traditional music for launches and cultural evenings." },
@@ -99,61 +102,73 @@ export const SEO_FAQ = [
 
 export const PAGE_SEO = {
   home: {
-    title: `Chenda Melam Chennai | Wedding Tamil Nadu AP Telangana | ${SITE_NAME}`,
+    title: `Chenda Melam in Chennai | ${SITE_NAME}`,
     description:
-      "Book Chenda Melam for wedding in Chennai, Tamil Nadu, Andhra Pradesh & Telangana. Online Chenda Melam classes globally. Kerala wedding melam team. WhatsApp +91 6379 135 988.",
+      "Book Chenda Melam in Chennai for weddings, temples & events. Kerala style traditional Melam specialists — Tamil Nadu, AP & Telangana. WhatsApp +91 6379 135 988.",
     path: "/",
   },
   wedding: {
-    title: "Chenda Melam for Wedding | Chennai, Tamil Nadu, Andhra Pradesh, Telangana",
+    title: "Chenda Melam for Wedding in Chennai | Kerala Melam Booking",
     description:
-      "Book wedding Chenda Melam in Chennai, Tamil Nadu, Andhra Pradesh & Telangana. Groom entry, baraat, reception. Professional Kerala Chenda Melam team. All South India.",
+      "Book Chenda Melam for wedding in Chennai — groom entry, baraat, reception & muhurtham. Kerala Melam team for Tamil Nadu, Andhra Pradesh & Telangana.",
     path: "/chenda-melam-chennai",
   },
   classes: {
-    title: "Online Chenda Melam Classes Global | Chennai Offline Classes",
+    title: "Chenda Melam Classes in Chennai | Online & Offline Training",
     description:
-      "Online Chenda Melam classes worldwide — USA, UK, UAE, Singapore & more. Offline classes in Chennai & Tamil Nadu. Panchari Melam, Pandi Melam training. Enroll today.",
+      "Chenda Melam classes in Chennai — online worldwide and offline with specialist gurus. Learn Panchari Melam, Pandi Melam and classical forms.",
     path: "/chenda-classes-chennai",
   },
   courses: {
-    title: "Chenda Melam Courses | Kerala Percussion Training",
-    description: "Traditional Chenda, Thimila, Idakka courses — beginner to advanced. Chenda Melam classes with expert instruction.",
+    title: "Chenda Melam Courses in Chennai | Kerala Percussion Training",
+    description:
+      "Chenda Melam courses in Chennai — beginner to advanced Chenda, Thimila and Idakka training under master gurus.",
     path: "/courses",
   },
   melams: {
-    title: "Panchari Melam Chennai | Kerala Melam Forms Guide",
-    description: "Learn Panchari Melam, Pandi Melam, Chempada, Adantha & Dhruvam — classical Chenda Melam forms performed at weddings and temples in Chennai.",
+    title: "Chenda Melam Forms in Chennai | Panchari Melam Guide",
+    description:
+      "Explore Chenda Melam forms in Chennai — Panchari, Pandi, Chempada, Adantha & Dhruvam for weddings and temple festivals.",
     path: "/melams",
   },
   programs: {
-    title: "Chenda Melam Programs | Wedding Tamil Nadu, Andhra Pradesh, Telangana",
-    description: "Kerala Chenda Melam for weddings across Chennai, Tamil Nadu, Andhra Pradesh & Telangana. Temple festivals, corporate events. Book professional artists.",
+    title: "Chenda Melam Programs in Chennai | Weddings & Events",
+    description:
+      "Chenda Melam programs in Chennai for weddings, temple festivals, corporate events and cultural shows across South India.",
     path: "/programs",
   },
+  fusions: {
+    title: "Chenda Melam Fusion in Chennai | Instrument Collaborations",
+    description:
+      "Chenda Melam fusion in Chennai — Kerala Melam with Mridangam, Parai, Kanjira and folk drums for weddings, stages and cultural collaborations.",
+    path: "/fusions",
+  },
   contact: {
-    title: "Book Chenda Melam Chennai | Contact & WhatsApp Booking",
-    description: "Chenda Melam booking Chennai — call +91 6379 135 988 or WhatsApp. Wedding Chenda Melam, Kerala melam team contact number.",
+    title: "Book Chenda Melam in Chennai | Contact & WhatsApp",
+    description:
+      "Book Chenda Melam in Chennai — call or WhatsApp +91 6379 135 988. Kerala wedding Melam across Chennai and South India.",
     path: "/contact",
   },
   gallery: {
-    title: "Chenda Melam Gallery | Wedding & Temple Performances Chennai",
-    description: `Photo gallery of Chenda Melam weddings, temple programs, and Kerala percussion performances by ${SITE_NAME} across Tamil Nadu.`,
+    title: "Chenda Melam Gallery in Chennai | Wedding & Temple Photos",
+    description: `Chenda Melam gallery in Chennai — wedding, temple and cultural performance photos by ${SITE_NAME}.`,
     path: "/gallery",
   },
   testimonials: {
-    title: "Chenda Melam Reviews | Wedding & Event Client Testimonials",
-    description: `Read wedding Chenda Melam reviews, event testimonials, and program feedback from clients across Chennai and South India. ${SITE_NAME} — rated 5 stars by planners and families.`,
+    title: "Chenda Melam Reviews in Chennai | Client Testimonials",
+    description: `Chenda Melam reviews in Chennai — wedding and event testimonials from families and planners. ${SITE_NAME}.`,
     path: "/testimonials",
   },
   instruments: {
-    title: "Kerala Percussion Instruments | Chenda, Maddalam, Idakka Guide",
-    description: "Explore Chenda, Maddalam, Idakka, Thimila, and Kurumkuzhal — traditional Kerala temple instruments used in Panchari Melam and Panchavadyam.",
+    title: "Instruments for Chenda Melam in Chennai | Kerala Percussion",
+    description:
+      "Instruments for Chenda Melam in Chennai — Chenda, Maddalam, Idakka, Thimila and Kurumkuzhal used in Melam and Panchavadyam.",
     path: "/instruments",
   },
   awards: {
-    title: "Awards & Honors | Guru Thiruvambady Vineesh Maarar",
-    description: "Awards and honours conferred on Guru Thiruvambady Vineesh Maarar for Kerala percussion arts, Chenda Melam pedagogy, and cultural preservation.",
+    title: "Chenda Melam Awards in Chennai | Guru Vineesh Maarar",
+    description:
+      "Awards and honours for Chenda Melam and Kerala percussion — Guru Thiruvambady Vineesh Maarar.",
     path: "/awards",
   },
 };
@@ -163,11 +178,19 @@ export const getLocalBusinessSchema = () => ({
   "@type": "MusicGroup",
   name: SITE_NAME,
   description:
-    "Professional Chenda Melam team for weddings in Chennai, Tamil Nadu, Andhra Pradesh, and Telangana. Online Chenda Melam classes globally. Kerala traditional music, Panchari Melam, Panchavadyam.",
+    "Kerala style traditional Chenda Melam specialists for weddings in Chennai, Tamil Nadu, Andhra Pradesh, and Telangana. Online Chenda Melam classes globally. Panchari Melam, Panchavadyam.",
   url: SITE_URL,
   telephone: CONTACT.phoneTel,
   email: CONTACT.email,
-  image: `${SITE_URL}/tvs-logo.png`,
+  image: `${SITE_URL}/thiruvam_logo.png`,
+  logo: `${SITE_URL}/thiruvam_logo.png`,
+  priceRange: "$$",
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "09:00",
+    closes: "21:00",
+  },
   address: {
     "@type": "PostalAddress",
     streetAddress: CONTACT.address.line1,
@@ -185,9 +208,10 @@ export const getLocalBusinessSchema = () => ({
   ],
   sameAs: [CONTACT.instagram, CONTACT.facebook],
   knowsAbout: [
+    "Kerala Style Traditional Chenda Melam", "Chenda Melam Specialists",
     "Chenda Melam", "Kerala Chenda Melam", "Wedding Chenda Melam",
     "Online Chenda Melam Class", "Panchari Melam", "Panchavadyam",
-    "Kerala Wedding Orchestra", "Chenda Melam Tamil Nadu",
+    "Kerala Chenda Melam for wedding", "Chenda Melam Tamil Nadu",
     "Chenda Melam Andhra Pradesh", "Chenda Melam Telangana",
   ],
 });

@@ -2,6 +2,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "../styles/Footer.css";
 import { CONTACT, BRAND_NAME } from "../data/contactInfo";
+import BrandLogo from "../components/BrandLogo";
+import { BRAND_TAGLINE } from "../data/brandMessaging";
 import { CHENNAI_AREA_PAGES, getAreaPath } from "../data/chennaiAreaPages";
 
 const FooterLink = ({ to, children }) => (
@@ -21,6 +23,15 @@ const FooterLink = ({ to, children }) => (
 const Footer = () => {
   return (
     <footer className="footer">
+      <div className="footer-brand-bar">
+        <BrandLogo
+          size="lg"
+          linked
+          showName
+          tagline={BRAND_TAGLINE}
+          className="footer-brand"
+        />
+      </div>
       <div className="footer-container">
         <div className="footer-section">
           <h3 className="footer-heading">Quick Links</h3>
@@ -29,8 +40,10 @@ const Footer = () => {
             <li><FooterLink to="/chenda-melam-chennai">Chenda Melam Chennai</FooterLink></li>
             <li><FooterLink to="/chenda-classes-chennai">Chenda Classes Chennai</FooterLink></li>
             <li><FooterLink to="/courses">Courses</FooterLink></li>
-            <li><FooterLink to="/melams">Panchari Melam</FooterLink></li>
+            <li><FooterLink to="/melams">Chenda Melam Forms</FooterLink></li>
+            <li><FooterLink to="/fusions">Chenda Melam Fusion</FooterLink></li>
             <li><FooterLink to="/programs">Wedding Programs</FooterLink></li>
+            <li><FooterLink to="/awards">Awards</FooterLink></li>
             <li><FooterLink to="/gallery">Gallery</FooterLink></li>
             <li><FooterLink to="/contact">Book Chenda Melam</FooterLink></li>
           </ul>
@@ -94,7 +107,7 @@ const Footer = () => {
       </div>
 
       <div className="footer-bottom">
-        <p className="footer-text">© 2025 {BRAND_NAME}, Chennai. All Rights Reserved.</p>
+        <p className="footer-text">© {new Date().getFullYear()} {BRAND_NAME}, Chennai. All Rights Reserved.</p>
         <div className="footer-social-links">
           <a href={CONTACT.facebook} target="_blank" rel="noopener noreferrer" className="footer-social-link">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

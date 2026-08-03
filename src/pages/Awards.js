@@ -46,7 +46,7 @@ const Awards = () => {
         ogImage={SEO_IMAGES.awards}
       />
       <div className="courses-header">
-        <h1 className="courses-title">Awards & Honors</h1>
+        <h1 className="courses-title">Chenda Melam Awards in Chennai</h1>
         <p className="courses-subtitle">
           Recognitions conferred upon our Guru, Thiruvambady Vineesh Maarar, for preserving
           Kerala's percussion heritage and advancing traditional pedagogy through online and offline training.

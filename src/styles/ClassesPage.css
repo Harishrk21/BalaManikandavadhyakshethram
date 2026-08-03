@@ -7,24 +7,32 @@
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Hero */
+/* Hero with full-bleed training photo */
 .classes-hero {
   position: relative;
+  min-height: clamp(420px, 62vh, 560px);
   padding: 110px 20px 56px;
   text-align: center;
   overflow: hidden;
-  border-bottom: 1px solid rgba(250, 204, 21, 0.12);
-  background: linear-gradient(160deg, #1a2332 0%, #0f172a 45%, #111827 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0f172a;
+  background-size: cover;
+  background-position: center 35%;
+  background-repeat: no-repeat;
 }
 
-.classes-hero__glow {
+.classes-hero__overlay {
   position: absolute;
-  top: -40%;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(700px, 90vw);
-  height: 400px;
-  background: radial-gradient(ellipse, rgba(250, 204, 21, 0.12) 0%, transparent 70%);
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.72) 0%,
+    rgba(15, 23, 42, 0.82) 45%,
+    rgba(15, 23, 42, 0.94) 78%,
+    #0f172a 100%
+  );
   pointer-events: none;
 }
 
@@ -33,6 +41,15 @@
   z-index: 1;
   max-width: 780px;
   margin: 0 auto;
+}
+
+.classes-hero-logo {
+  justify-content: center;
+  margin: 0 auto 18px;
+}
+
+.classes-hero-specialties {
+  margin: 20px auto 8px;
 }
 
 .classes-eyebrow {
@@ -472,6 +489,8 @@
 
   .classes-hero {
     padding: 120px 40px 64px;
+    min-height: clamp(460px, 58vh, 580px);
+    background-position: center 30%;
   }
 
   .classes-body {

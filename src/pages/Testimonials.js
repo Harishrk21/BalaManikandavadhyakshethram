@@ -27,7 +27,7 @@ const Testimonials = () => {
         jsonLd={getReviewSchema(testimonials)}
       />
       <header className="testimonials-header">
-        <h1 className="testimonials-title">Chenda Melam Reviews & Testimonials</h1>
+        <h1 className="testimonials-title">Chenda Melam Reviews in Chennai</h1>
         <p className="testimonials-subtitle">
           Reviews from wedding families, event organisers, and temple committees who booked our
           Chenda Melam programs — plus voices from students learning at {SITE_NAME}.

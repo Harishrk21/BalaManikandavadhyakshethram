@@ -11,8 +11,8 @@ const Melams = () => {
     <div className="melams-page">
       <SEO title={PAGE_SEO.melams.title} description={PAGE_SEO.melams.description} path={PAGE_SEO.melams.path} ogImage={SEO_IMAGES.melams} />
       <header className="melams-header">
-        <span className="melams-eyebrow">Chenda Melam Chennai</span>
-        <h1 className="melams-title">Panchari Melam & Kerala Chenda Melam Forms</h1>
+        <span className="melams-eyebrow">Chenda Melam in Chennai</span>
+        <h1 className="melams-title">Chenda Melam Forms in Chennai</h1>
         <p className="melams-subtitle">
           {melamIntro.subtitle} Book our <Link to="/chenda-melam-chennai">wedding Chenda Melam Chennai</Link> team or
           join <Link to="/chenda-classes-chennai">Chenda Melam classes</Link> to learn these forms.

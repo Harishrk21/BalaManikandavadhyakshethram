@@ -60,7 +60,7 @@ export const CHENNAI_AREA_PAGES = [
     "omr",
     "OMR",
     ["Perungudi", "Sholinganallur", "Thoraipakkam", "Siruseri"],
-    "OMR (IT Corridor) weddings demand premium Kerala wedding bands — we serve luxury hotels, beach resorts, and banquet halls along Old Mahabalipuram Road.",
+    "OMR (IT Corridor) weddings demand premium Kerala Chenda Melam for wedding — we serve luxury hotels, beach resorts, and banquet halls along Old Mahabalipuram Road.",
     "IT corridor weddings often combine modern banquet settings with traditional groom entry — we tailor repertoire from Chempada to Panchari based on your venue acoustics and guest profile.",
     "Old Mahabalipuram Road"
   ),
@@ -98,7 +98,7 @@ export const CHENNAI_AREA_PAGES = [
     "Avadi",
     ["Ambattur", "Poonamallee", "Thirumullaivoyal", "Red Hills"],
     "Avadi and northwest Chennai weddings — Kerala Chenda Melam for marriage halls, army cantonment area functions, and residential celebrations.",
-    "Northwest Chennai from Avadi to Ambattur sees growing demand for Kerala wedding bands — we travel with full percussion setup for groom entry and evening programs."
+    "Northwest Chennai from Avadi to Ambattur sees growing demand for Kerala Chenda Melam for wedding — we travel with full percussion setup for groom entry and evening programs."
   ),
   makeArea(
     "ambattur",
@@ -146,7 +146,7 @@ export const getAreaSlugForName = (name) =>
   CHENNAI_AREA_PAGES.find((a) => a.name === name)?.slug;
 
 export const getAreaSeo = (area) => ({
-  title: `Chenda Melam ${area.name} | Wedding Kerala Melam ${area.name} Chennai`,
-  description: `Book Chenda Melam ${area.name} Chennai for weddings — groom entry, baraat, reception. Professional Kerala Chenda Melam team near ${area.name}. WhatsApp booking.`,
+  title: `Chenda Melam in ${area.name} | Wedding Melam Chennai`,
+  description: `Book Chenda Melam in ${area.name}, Chennai for weddings — groom entry, baraat, reception. Professional Kerala Melam team. WhatsApp +91 6379 135 988.`,
   path: getAreaPath(area.slug),
 });

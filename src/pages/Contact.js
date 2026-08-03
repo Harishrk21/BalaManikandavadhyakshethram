@@ -5,6 +5,8 @@ import "../styles/EnrollmentForm.css";
 import { CONTACT, BRAND_NAME } from "../data/contactInfo";
 import SEO from "../components/SEO";
 import BookingForm from "../components/BookingForm";
+import BrandSpecialties from "../components/BrandSpecialties";
+import { BRAND_TAGLINE } from "../data/brandMessaging";
 import { PAGE_SEO, getContactPageSchema, getLocalBusinessSchema } from "../data/seoData";
 import { SEO_IMAGES } from "../data/seoImages";
 
@@ -24,12 +26,12 @@ const Contact = () => {
 
       <div className="contact-page-inner">
         <header className="contact-page-header">
-          <span className="contact-eyebrow">Book · Enroll · Get Quote</span>
-          <h1 className="contact-title">Book Chenda Melam & Events</h1>
+          <span className="contact-eyebrow">{BRAND_TAGLINE}</span>
+          <h1 className="contact-title">Book Chenda Melam in Chennai</h1>
           <p className="contact-intro">
-            Wedding Chenda Melam, temple programs, corporate events, or course enrollment —
-            fill in the form or reach us instantly on WhatsApp.
+            Book a wedding performance, temple program, or course enrollment — fill in the form below or message us on WhatsApp.
           </p>
+          <BrandSpecialties compact className="contact-specialties" />
           <a
             href={CONTACT.whatsapp}
             className="contact-whatsapp-cta"

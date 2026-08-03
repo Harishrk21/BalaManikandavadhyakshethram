@@ -17,6 +17,15 @@
   margin-bottom: clamp(32px, 5vw, 48px);
 }
 
+.contact-page-logo {
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.contact-specialties {
+  margin: 18px auto 24px;
+}
+
 .contact-eyebrow {
   display: inline-block;
   font-size: 0.75rem;

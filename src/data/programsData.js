@@ -66,7 +66,7 @@ const programs = [
       "Processional welcome beats",
       "Elegant shorter formats",
       "Indoor and outdoor venues",
-      "Traditional Kerala wedding entry",
+      "Traditional Kerala Chenda Melam for wedding entry",
     ],
     details:
       "Add the grandeur of Kerala's festival drums to your special day. Our wedding programs include welcoming processions, mandapam accompaniments, and reception cultural segments. We coordinate with event planners to ensure punctual, visually striking performances that honour tradition without overwhelming the ceremony.",

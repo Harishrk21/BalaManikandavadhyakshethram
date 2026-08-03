@@ -2,7 +2,9 @@ import React from "react";
 import { Link } from "react-router-dom";
 import programs from "../data/programsData";
 import SEO from "../components/SEO";
+import BrandSpecialties from "../components/BrandSpecialties";
 import { PAGE_SEO } from "../data/seoData";
+import { BRAND_TAGLINE } from "../data/brandMessaging";
 import { SEO_IMAGES } from "../data/seoImages";
 import "../styles/Programs.css";
 
@@ -11,12 +13,14 @@ const Programs = () => {
     <div className="programs-page">
       <SEO title={PAGE_SEO.programs.title} description={PAGE_SEO.programs.description} path={PAGE_SEO.programs.path} ogImage={SEO_IMAGES.programs} />
       <header className="programs-header">
-        <h1 className="programs-title">Chenda Melam Programs — Weddings & Events Tamil Nadu</h1>
+        <span className="programs-eyebrow">{BRAND_TAGLINE}</span>
+        <h1 className="programs-title">Chenda Melam Programs in Chennai</h1>
         <p className="programs-subtitle">
-          Professional <Link to="/chenda-melam-chennai">Chenda Melam for wedding</Link> in Chennai, Tamil Nadu, Andhra Pradesh & Telangana.
-          Kerala traditional music for groom entry, reception, temple festivals, and corporate events.
-          <Link to="/chenda-classes-chennai"> Online Chenda Melam classes global</Link> also available.
+          <strong>Kerala style traditional Chenda Melam specialists</strong> for weddings in Chennai, Tamil Nadu, Andhra Pradesh & Telangana.
+          Authentic Kerala melam for groom entry, reception, temple festivals, and corporate events.
+          <Link to="/chenda-classes-chennai"> Online classes with specialist gurus</Link> also available.
         </p>
+        <BrandSpecialties compact className="programs-specialties" />
         <Link to="/" className="programs-back-btn">Back to Home</Link>
       </header>
 
@@ -76,7 +80,8 @@ const Programs = () => {
         </p>
         <div className="programs-cta-actions">
           <Link to="/contact" className="programs-cta-btn primary">Contact Us</Link>
-          <Link to="/melams" className="programs-cta-btn secondary">Explore Chenda Melam Forms</Link>
+          <Link to="/fusions" className="programs-cta-btn secondary">Explore Fusion Melam</Link>
+          <Link to="/melams" className="programs-cta-btn secondary">Explore Melam Forms</Link>
         </div>
       </section>
     </div>

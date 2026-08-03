@@ -6,7 +6,7 @@
 
 .instagram-carousel-header {
   text-align: center;
-  padding: 0 20px 32px;
+  padding: 0 20px 24px;
   max-width: 700px;
   margin: 0 auto;
 }
@@ -22,7 +22,22 @@
   color: #94a3b8;
   font-size: 1rem;
   line-height: 1.6;
-  margin: 0 0 20px;
+  margin: 0 0 16px;
+}
+
+.instagram-carousel-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.instagram-carousel-hint {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #64748b;
 }
 
 .instagram-follow-link {
@@ -30,6 +45,7 @@
   align-items: center;
   gap: 8px;
   padding: 10px 22px;
+  margin-bottom: 10px;
   border-radius: 999px;
   background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
   color: white;
@@ -48,6 +64,46 @@
   position: relative;
   width: 100%;
   overflow: hidden;
+}
+
+.instagram-carousel-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 6;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(250, 204, 21, 0.5);
+  background: rgba(15, 23, 42, 0.92);
+  color: #facc15;
+  font-size: 1.75rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+  padding: 0 0 2px;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.instagram-carousel-nav:hover {
+  background: rgba(250, 204, 21, 0.2);
+  border-color: #facc15;
+}
+
+.instagram-carousel-nav:active {
+  transform: translateY(-50%) scale(0.96);
+}
+
+.instagram-carousel-nav-left {
+  left: 12px;
+}
+
+.instagram-carousel-nav-right {
+  right: 12px;
 }
 
 .instagram-carousel-fade {
@@ -71,23 +127,32 @@
 
 .instagram-carousel-track {
   display: flex;
+  flex-wrap: nowrap;
   gap: 20px;
-  width: max-content;
-  animation: instagram-scroll 80s linear infinite;
-  padding: 12px 0;
+  width: 100%;
+  max-width: 100%;
+  padding: 12px 56px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  cursor: grab;
+  touch-action: pan-x;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  position: relative;
+  z-index: 1;
 }
 
-.instagram-carousel-wrapper:hover .instagram-carousel-track {
-  animation-play-state: paused;
+.instagram-carousel-track::-webkit-scrollbar {
+  display: none;
 }
 
-@keyframes instagram-scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
+.instagram-carousel-track.is-dragging {
+  cursor: grabbing;
+  scroll-behavior: auto;
+  user-select: none;
 }
 
 .instagram-carousel-card {
@@ -100,10 +165,11 @@
   border: 2px solid rgba(250, 204, 21, 0.2);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   transition: transform 0.3s ease, border-color 0.3s ease;
+  scroll-snap-align: center;
 }
 
-.instagram-carousel-card:hover {
-  transform: scale(1.04);
+.instagram-carousel-track:not(.is-dragging) .instagram-carousel-card:hover {
+  transform: scale(1.03);
   border-color: #facc15;
 }
 
@@ -112,6 +178,7 @@
   height: 100%;
   object-fit: cover;
   display: block;
+  pointer-events: none;
 }
 
 .instagram-card-overlay {
@@ -123,9 +190,11 @@
   justify-content: center;
   opacity: 0;
   transition: opacity 0.3s ease;
+  pointer-events: none;
 }
 
-.instagram-carousel-card:hover .instagram-card-overlay {
+.instagram-carousel-card:hover .instagram-card-overlay,
+.instagram-carousel-card:focus-visible .instagram-card-overlay {
   opacity: 1;
 }
 
@@ -137,6 +206,7 @@
 
   .instagram-carousel-track {
     gap: 24px;
+    padding: 12px 64px;
   }
 }
 
@@ -156,19 +226,28 @@
   .instagram-carousel-fade {
     width: 40px;
   }
+
+  .instagram-carousel-hint {
+    font-size: 0.78rem;
+  }
+
+  .instagram-carousel-nav {
+    width: 38px;
+    height: 38px;
+    font-size: 1.5rem;
+  }
+
+  .instagram-carousel-nav-left {
+    left: 6px;
+  }
+
+  .instagram-carousel-nav-right {
+    right: 6px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .instagram-carousel-track {
-    animation: none;
-    overflow-x: auto;
-    width: 100%;
-    padding: 8px 16px;
     scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .instagram-carousel-card {
-    scroll-snap-align: center;
   }
 }

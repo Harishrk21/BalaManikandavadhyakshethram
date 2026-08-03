@@ -9,3 +9,7 @@ export const WEDDING_IMAGES = {
   night: "gallery-may-night-performance.jpeg",
   temple: "gallery-temple-shrine-group.jpeg",
 };
+
+export const CLASSES_IMAGES = {
+  hero: "gallery-training-session-march.jpeg",
+};

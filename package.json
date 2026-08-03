@@ -21,7 +21,7 @@
   "scripts": {
     "prebuild": "node scripts/generate-sitemap.mjs",
     "build": "react-scripts build",
-    "build:netlify": "PRERENDER=0 npm run build",
+    "build:netlify": "npm run build",
     "postbuild": "node scripts/prerender.mjs",
     "generate-sitemap": "node scripts/generate-sitemap.mjs",
     "start": "react-scripts start",

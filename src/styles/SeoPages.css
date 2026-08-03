@@ -1,9 +1,37 @@
+.seo-breadcrumbs {
+  margin: 0 0 20px;
+  font-size: 0.82rem;
+  color: #94a3b8;
+}
+
+.seo-breadcrumbs a {
+  color: #facc15;
+  text-decoration: none;
+}
+
+.seo-breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.seo-steps {
+  margin: 0;
+  padding-left: 22px;
+  color: #cbd5e1;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.seo-steps li {
+  margin-bottom: 10px;
+}
+
 .seo-page {
   background: #0f172a;
   color: #e2e8f0;
   min-height: 100vh;
   width: 100%;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
 }
 
 .seo-page-inner {
@@ -42,6 +70,15 @@
   z-index: 1;
   max-width: 860px;
   margin: 0 auto;
+}
+
+.seo-hero-logo {
+  justify-content: center;
+  margin: 0 auto 18px;
+}
+
+.seo-hero-specialties {
+  margin: 20px auto 8px;
 }
 
 .seo-hero-banner .seo-eyebrow {
@@ -89,6 +126,48 @@
 }
 
 .seo-gallery-strip__caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 10px 12px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+  color: #f1f5f9;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* Photo showcase — all wedding images in one section */
+.seo-photo-showcase__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 8px 0 20px;
+}
+
+.seo-photo-showcase__item {
+  position: relative;
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border: 1px solid rgba(250, 204, 21, 0.15);
+  background: #0f172a;
+}
+
+.seo-photo-showcase__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.seo-photo-showcase__item:hover img {
+  transform: scale(1.04);
+}
+
+.seo-photo-showcase__item figcaption {
   position: absolute;
   bottom: 0;
   left: 0;
@@ -255,6 +334,24 @@
 
 .seo-hero-lead strong {
   color: #f1f5f9;
+}
+
+.seo-coverage-summary {
+  text-align: center;
+  padding: 32px 24px;
+  border-radius: 16px;
+  border: 1px solid rgba(250, 204, 21, 0.15);
+  background: rgba(30, 41, 59, 0.45);
+}
+
+.seo-coverage-summary .seo-section-intro {
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.seo-coverage-summary .seo-cta-row {
+  justify-content: center;
 }
 
 .seo-cta-row {
@@ -588,6 +685,11 @@
 
   .seo-gallery-strip {
     grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+
+  .seo-photo-showcase__grid {
+    grid-template-columns: repeat(3, 1fr);
     gap: 14px;
   }
 

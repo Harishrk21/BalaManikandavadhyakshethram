@@ -7,7 +7,6 @@
 
 [build.environment]
   NODE_VERSION = "20"
-  PRERENDER = "0"
   CI = "true"
 
 # SPA client-side routing — all routes serve index.html

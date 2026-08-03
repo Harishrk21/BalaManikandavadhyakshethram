@@ -1,0 +1,59 @@
+.service-areas {
+  margin: 8px 0 40px;
+  padding: 28px 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(250, 204, 21, 0.18);
+  background: rgba(30, 41, 59, 0.4);
+}
+
+.service-areas h2 {
+  margin: 0 0 10px;
+  color: #facc15;
+  font-size: clamp(1.25rem, 3.5vw, 1.6rem);
+  text-align: center;
+}
+
+.service-areas-intro {
+  margin: 0 auto 22px;
+  max-width: 640px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.service-areas-sub {
+  margin: 0 0 12px;
+  color: #fde68a;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.service-areas-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.service-areas-links a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(250, 204, 21, 0.22);
+  background: rgba(15, 23, 42, 0.55);
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.service-areas-links a:hover {
+  color: #facc15;
+  border-color: rgba(250, 204, 21, 0.55);
+  background: rgba(250, 204, 21, 0.1);
+}
+
+.service-areas--compact {
+  padding: 20px 16px;
+}

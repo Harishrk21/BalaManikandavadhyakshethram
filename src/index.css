@@ -10,15 +10,39 @@ html {
   scroll-padding-top: 88px;
 }
 
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 68px;
+  }
+}
+
 body {
   margin: 0;
   background-color: #0f172a;
-  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Helvetica Neue', sans-serif;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
   min-width: 320px;
+}
+
+h1,
+h2,
+.hero-title,
+.brand-name,
+.seo-hero h1,
+.seo-hero-banner h1,
+.classes-hero h1,
+.programs-title,
+.courses-title,
+.fusions-title,
+.melams-title,
+.gallery-title,
+.testimonials-title,
+.contact-title,
+.instruments-header h1 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  letter-spacing: 0.01em;
 }
 
 img,
@@ -40,5 +64,5 @@ select {
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
 }

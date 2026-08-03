@@ -114,7 +114,7 @@ export const CITY_SEO_PAGES = [
   makeCity(
     "Guntur",
     "Andhra Pradesh",
-    "Guntur marriage halls and open-ground weddings — book experienced Chenda Melam artists for authentic Kerala wedding percussion.",
+    "Guntur marriage halls and open-ground weddings — book experienced Chenda Melam artists for authentic Kerala Chenda Melam for wedding.",
     ["Tenali", "Narasaraopet", "Chilakaluripet", "Vijayawada"]
   ),
   makeCity(
@@ -156,7 +156,7 @@ export const CITY_SEO_PAGES = [
   makeCity(
     "Kadapa",
     "Andhra Pradesh",
-    "Kadapa (YSR district) weddings — authentic Kerala wedding band for marriage halls and residential celebrations.",
+    "Kadapa (YSR district) weddings — authentic Kerala Chenda Melam for wedding at marriage halls and residential celebrations.",
     ["Proddatur", "Rayachoti", "Rajampet", "Tirupati"]
   ),
   makeCity(
@@ -204,7 +204,7 @@ export const CITY_SEO_PAGES = [
   makeCity(
     "Nalgonda",
     "Telangana",
-    "Nalgonda marriage celebrations — professional Kerala wedding percussion for muhurtham and reception bookings.",
+    "Nalgonda marriage celebrations — professional Kerala Chenda Melam for wedding at muhurtham and reception bookings.",
     ["Suryapet", "Miryalaguda", "Bhongir", "Hyderabad"]
   ),
   makeCity(
@@ -228,7 +228,7 @@ export const getCityPath = (slug) => `/chenda-melam-${slug}`;
 export const getCitySlugForName = (name) => CITY_SEO_PAGES.find((c) => c.name === name)?.slug;
 
 export const getCitySeo = (city) => ({
-  title: `Chenda Melam ${city.name} | Wedding Kerala Melam ${city.name} ${city.state}`,
-  description: `Book Chenda Melam ${city.name} for weddings — groom entry, baraat, reception. Professional Kerala Chenda Melam team in ${city.state}. WhatsApp booking.`,
+  title: `Chenda Melam in ${city.name} | Wedding Melam ${city.state}`,
+  description: `Book Chenda Melam in ${city.name}, ${city.state} for weddings — groom entry, baraat, reception. Professional Kerala Melam team. WhatsApp +91 6379 135 988.`,
   path: getCityPath(city.slug),
 });
